@@ -4,7 +4,7 @@
 
 # Let Claude Cook
 
-**A field guide to turning rough ideas into requests you can test.** Thirty prompts for coding, research and writing, with a worked example from a racing game. Pick one and paste it into the assistant you use. The title is a stream joke. The prompts work as plain text.
+**A field guide to turning rough ideas into requests you can test.** Thirty-one prompts for coding, research and writing, with a worked example from a racing game. Pick one and paste it into the assistant you use. The title is a stream joke. The prompts work as plain text.
 
 ## Start with one sentence
 
@@ -25,6 +25,7 @@ This question grew out of [xQc’s conversation with Lauren Tan](https://x.com/c
 | --- | --- |
 | I can describe a feeling | [Translate a rambling idea](prompts/ask.md#p01) · [Learn words that change the design](prompts/ask.md#p02) · [Interview me where it matters](prompts/ask.md#p04) |
 | I need trustworthy evidence | [Borrow an expert’s blank worksheet](prompts/research.md#p07) · [Search before guessing the answer](prompts/research.md#p08) · [Read a paper as a decision](prompts/research.md#p10) |
+| I need to rethink a finished paper | [Rethink a finished paper](prompts/learn.md#p31) |
 | I need a working prototype | [Prototype the part you can judge](prompts/build.md#p13) · [Build a tuning panel](prompts/build.md#p14) · [Turn a bug into a replay](prompts/build.md#p16) |
 | The output feels off | [Protect the test that judges the change](prompts/review.md#p19) · [Recover from a near miss](prompts/review.md#p22) · [Merge feedback without losing the goal](prompts/review.md#p24) |
 | I want to repeat a success | [Hand off a long project](prompts/learn.md#p25) · [Run a fair prompt comparison](prompts/learn.md#p28) · [Distill a successful session](prompts/learn.md#p29) |
@@ -32,7 +33,7 @@ This question grew out of [xQc’s conversation with Lauren Tan](https://x.com/c
 ## Three ways to read
 
 - **Follow a case** · [From a vague wish to a useful test](docs/guide.md) follows a lap from the first complaint to a repeatable test. It also explains the evidence behind blank worksheets, neutral search queries and independent checks.
-- **Browse all 30** · [Full prompt index](docs/index.md) links to every example and copyable block. Each prompt stands on its own. Replace the bracketed text, add a concrete example, and keep only the constraints that matter.
+- **Browse all 31** · [Full prompt index](docs/index.md) links to every example and copyable block. Each prompt stands on its own. Replace the bracketed text, add a concrete example, and keep only the constraints that matter.
 - **Go to the sources** · [Tools and reading list](docs/sources.md) covers the projects, model guides, experiments and community discussions behind the collection. The field notes focus on 15 November to 15 December 2026.
 
 ## Search offline
