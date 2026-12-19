@@ -50,7 +50,7 @@ Protect the test, audit claims, write for a reader, and revise with care.
 
 ## [Keep what works](../prompts/learn.md)
 
-Manage long projects, test instructions, and turn successful runs into skills.
+Manage long projects, revisit finished work, and turn useful lessons into skills.
 
 - 25 · [Hand off a long project](../prompts/learn.md#p25)
 - 26 · [Make a correction last](../prompts/learn.md#p26)
@@ -58,3 +58,4 @@ Manage long projects, test instructions, and turn successful runs into skills.
 - 28 · [Run a fair prompt comparison](../prompts/learn.md#p28)
 - 29 · [Distill a successful session](../prompts/learn.md#p29)
 - 30 · [Optimize from failure traces](../prompts/learn.md#p30)
+- 31 · [Rethink a finished paper](../prompts/learn.md#p31)
