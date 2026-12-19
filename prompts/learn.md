@@ -4,7 +4,7 @@
 
 Manage long projects, test instructions, and turn successful runs into skills.
 
-[25 Hand off a long project](#p25)  ·  [26 Make a correction last](#p26)  ·  [27 Audit stale instructions after an upgrade](#p27)  ·  [28 Run a fair prompt comparison](#p28)  ·  [29 Distill a successful session](#p29)  ·  [30 Optimize from failure traces](#p30)
+[25 Hand off a long project](#p25)  ·  [26 Make a correction last](#p26)  ·  [27 Audit stale instructions after an upgrade](#p27)  ·  [28 Run a fair prompt comparison](#p28)  ·  [29 Distill a successful session](#p29)  ·  [30 Optimize from failure traces](#p30)  ·  [31 Rethink a finished paper](#p31)
 
 <a id="p25"></a>
 
