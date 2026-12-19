@@ -50,7 +50,7 @@
 
 ## [把经验留下来](../prompts/learn.zh-CN.md)
 
-接续长期项目、对照测试提示词、从成功会话中提炼技能。
+接续长期项目、重看已完成的工作，并把有用经验留给后续任务。
 
 - 25 · [让长项目顺利接续](../prompts/learn.zh-CN.md#p25)
 - 26 · [把纠错变成长期改进](../prompts/learn.zh-CN.md#p26)
@@ -58,3 +58,4 @@
 - 28 · [公平比较两版提示](../prompts/learn.zh-CN.md#p28)
 - 29 · [从成功会话提炼技能](../prompts/learn.zh-CN.md#p29)
 - 30 · [从失败记录优化提示与工具](../prompts/learn.zh-CN.md#p30)
+- 31 · [重新思考已完成的论文](../prompts/learn.zh-CN.md#p31)
